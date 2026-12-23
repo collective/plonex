@@ -24,8 +24,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # Plone 6.2 supports Python through 3.14; unit tests also cover 3.15.
-        python: ['3.11', '3.14']
+        python: ['3.11', '3.15']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
