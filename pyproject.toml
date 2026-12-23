@@ -17,12 +17,12 @@ maintainers = [
     { name="Alessandro Pisa", email="pisa@syslab.com" },
 ]
 dependencies = [
-    "doit>=0.36,<0.37",
+    "doit",
     "argcomplete",
     "Jinja2",
     "packaging",
     "pip-requirements-parser",
-    "Pygments>=2.13,<3",
+    "Pygments",
     "PyYAML",
     "requests",
     "rich",
