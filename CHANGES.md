@@ -2,6 +2,14 @@
 
 <!-- towncrier release notes start -->
 
+## 0.0.1a3 (2026-12-23)
+
+
+### Bug fixes
+
+- Allow to use the latest doit version.
+  @ale-rt 
+
 ## 0.0.1a2 (2026-11-25)
 
 
