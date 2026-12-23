@@ -231,7 +231,7 @@ class Graph:
         # Receipts are the only durable state. Doit's DB is deliberately ephemeral
         # so read-only plans and execution use exactly the same freshness checks.
         class MemoryDB(JsonDB):
-            def __init__(self, name, codec):
+            def __init__(self, name, codec, module_name=None):
                 self.name = name
                 self._db = {}
                 self.codec = codec

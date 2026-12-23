@@ -166,8 +166,9 @@ def line_editing(history: CommandHistory | None = None) -> Iterator[None]:
         if history is not None:
             history.readline = None
             readline.clear_history()
-            for item in previous_history:
-                readline.add_history(item)
+            for previous_item in previous_history:
+                if previous_item is not None:
+                    readline.add_history(previous_item)
             readline.set_auto_history(True)
         readline.set_completer(previous_completer)
         readline.set_completer_delims(previous_delimiters)
